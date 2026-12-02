@@ -29,7 +29,7 @@ import excecoes.ItemIndisponivelException;
 import excecoes.LimiteDeEmprestimosException;
 import excecoes.NaoEncontradoException;
 
-/** Interface gráfica simples da biblioteca, feita com Swing. */
+
 public class TelaBiblioteca extends JFrame {
     private Biblioteca biblioteca;
     private JTextArea areaListagem;
